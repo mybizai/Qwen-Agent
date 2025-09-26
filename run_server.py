@@ -112,6 +112,8 @@ def main():
     os.environ['M6_CODE_INTERPRETER_WORK_DIR'] = code_interpreter_work_dir
 
     from qwen_agent.utils.utils import append_signal_handler, get_local_ip, logger
+import utils.transport
+import utils.session
     logger.info(server_config)
 
     if args.server_host == '0.0.0.0':
